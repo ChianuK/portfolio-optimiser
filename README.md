@@ -1,5 +1,7 @@
 # Portfolio Optimiser
 
+[![tests](https://github.com/ChianuK/portfolio-optimiser/actions/workflows/tests.yml/badge.svg)](https://github.com/ChianuK/portfolio-optimiser/actions/workflows/tests.yml)
+
 A Python library and interactive Streamlit app for building portfolios, measuring their risk, and testing whether the optimisation actually works out of sample.
 
 ![Efficient frontier](docs/images/frontier.png)
@@ -33,7 +35,7 @@ This matches the wider literature (DeMiguel, Garlappi & Uppal, 2009) and is why 
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/portfolio-optimiser.git
+git clone https://github.com/ChianuK/portfolio-optimiser.git
 cd portfolio-optimiser
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[app,dev]"
